@@ -12,17 +12,6 @@ Site web d’un salon de coiffure fictif à Montréal, fait en HTML, CSS et Java
 
 Le site s’adapte au mobile et au mode sombre. Les ciseaux s’animent au survol et les sections apparaissent en fondu. Les animations sont désactivées si l’appareil demande de réduire les mouvements.
 
-## Lancer le site
-
-Aucune installation ni compilation. Ouvrez `index.html` dans un navigateur. Une connexion Internet est nécessaire pour la carte et les polices.
-
-## Mettre en ligne avec GitHub Pages
-
-1. Ajoutez `index.html` et `README.md` à la racine du dépôt.
-2. Allez dans **Settings > Pages**.
-3. Sous **Build and deployment**, choisissez **Deploy from a branch**.
-4. Sélectionnez la branche `main`, le dossier `/ (root)`, puis **Save**.
-
 ## À savoir
 
 - Le salon, l’adresse, le téléphone, le courriel, les prix et les heures sont fictifs.
