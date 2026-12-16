@@ -1,7 +1,7 @@
 # Atelier Brise-Mèche
 <img width="737" height="444" alt="image" src="https://github.com/user-attachments/assets/ada8803f-a171-4151-b5c0-3c609298ec51" />
 
-Site web d’un salon de coiffure fictif à Montréal, fait en HTML, CSS et JavaScript dans un seul fichier.
+Site web d’un salon de coiffure fictif à Montréal, fait en HTML, CSS et JavaScript.
 
 ## Contenu
 
