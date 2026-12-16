@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atelier Brise-Mèche, coiffure à Montréal</title>
+<meta name="claude:search" content="Site web d’un salon de coiffure fictif à Montréal, en français. On consulte les services et les tarifs, les heures d’ouverture, la localisation et un formulaire de contact de démonstration. Style sobre et professionnel.">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500&family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f5f4;--card:#fff;--ink:#17302c;--soft:#526661;--brand:#1f5c50;--on:#fff;--line:#d3ddda;--accent:#c9a227;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1c1a;--card:#172926;--ink:#e8f0ed;--soft:#a5bab4;--brand:#7fc4b2;--on:#0f1c1a;--line:#2c433e}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1c1a;--card:#172926;--ink:#e8f0ed;--soft:#a5bab4;--brand:#7fc4b2;--on:#0f1c1a;--line:#2c433e}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.6 Figtree,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--card);z-index:10}
+h1,h2,.logo{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;line-height:1.15}
+h1{font-family:Figtree,system-ui,sans-serif;font-weight:800;font-size:clamp(2.6rem,7vw,4.4rem);line-height:1.08}h2{font-size:2.2rem;margin-bottom:1rem}h3{font-size:1.15rem}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--card);border-bottom:1px solid var(--line);z-index:5}
+.wrap{max-width:62rem;margin:auto;padding:0 1.2rem}
+header .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.4rem;padding-block:.7rem}
+.logo{font-size:1.5rem}
+a{color:var(--brand)}
+nav{display:flex;flex-wrap:wrap;gap:.2rem}
+nav a{color:var(--ink);text-decoration:none;padding:.45rem .8rem;border-radius:2rem}
+nav a[aria-current]{background:var(--brand);color:var(--on)}
+main{min-height:65vh}
+section{padding-block:3rem}
+.btn{display:inline-block;background:var(--brand);color:var(--on);border:0;border-radius:2rem;padding:.8rem 1.5rem;font:600 1rem Figtree,system-ui,sans-serif;text-decoration:none;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:2.5rem;align-items:center}
+.hero p{margin:1.2rem 0 1.8rem;color:var(--soft);max-width:30rem}
+.mirror{aspect-ratio:3/4;max-width:19rem;width:100%;margin:auto;border-radius:12rem 12rem .5rem .5rem;border:.6rem solid var(--accent);background:linear-gradient(150deg,#d7e6e2,#8fb7ad 55%,#1f5c50);display:grid;place-items:center}
+.mirror svg{width:84%;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1.5rem}
+.box{background:var(--card);border:1px solid var(--line);border-radius:.8rem;padding:1.5rem}
+ul{list-style:none;padding:0}
+li{display:flex;justify-content:space-between;gap:1rem;padding:.65rem 0;border-bottom:1px solid var(--line)}
+li:last-child{border:0}li b{white-space:nowrap}
+li.today{font-weight:600;color:var(--brand)}
+.note{color:var(--soft);font-size:.9rem;margin-top:1rem}
+.map{display:block;width:100%;height:18rem;border:0;border-radius:.6rem;margin:1rem 0}
+label{display:block;font-weight:600;margin-bottom:1rem}
+input,textarea,select{display:block;width:100%;margin-top:.3rem;padding:.7rem;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.5rem}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:.9rem;padding-block:1.5rem;text-align:center}
+[hidden]{display:none}
+.mirror svg{cursor:pointer;overflow:visible}
+.lame{transform-origin:50px 44.8px;transition:transform .25s ease}
+.mirror svg:hover .a,.mirror svg:active .a{animation:coupe-a .7s ease-in-out infinite}
+.mirror svg:hover .b,.mirror svg:active .b{animation:coupe-b .7s ease-in-out infinite}
+@keyframes coupe-a{50%{transform:rotate(-22deg)}}
+@keyframes coupe-b{50%{transform:rotate(22deg)}}
+main>section:not([hidden]){animation:entree .45s ease both}
+@keyframes entree{from{opacity:0;transform:translateY(14px)}}
+nav a,.btn{transition:background-color .25s,color .25s,transform .25s}
+.btn:hover{transform:translateY(-2px)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <span class="logo">Atelier Brise-Mèche</span>
+  <nav aria-label="Menu principal">
+    <a href="#accueil">Accueil</a><a href="#services">Services</a><a href="#horaire">Heures et adresse</a><a href="#contact">Nous contacter</a>
+  </nav>
+</div></header>
+<main class="wrap">
+
+<section id="accueil">
+  <div class="hero">
+    <div>
+      <h1>Salon de coiffure à Montréal</h1>
+      <p>Coupes, coloration et soins pour femmes, hommes et enfants. Réservez par téléphone au 514 555-0142 ou avec notre formulaire.</p>
+      <a class="btn" href="#contact">Prendre rendez-vous</a>
+      <p id="etat" aria-live="polite"></p>
+    </div>
+    <div class="mirror" aria-hidden="true">
+      <svg viewBox="0 0 100 100"><g class="lame a"><circle cx="30" cy="76" r="11"/><path d="M37 67L68 14"/></g><g class="lame b"><circle cx="70" cy="76" r="11"/><path d="M63 67L32 14"/></g></svg>
+    </div>
+  </div>
+</section>
+
+<section id="services" hidden>
+  <h2>Services et tarifs</h2>
+  <div class="grid">
+    <div class="box"><h3>Coupes</h3><ul>
+      <li><span>Coupe femme et coiffage</span><b>à partir de 65 $</b></li>
+      <li><span>Coupe homme</span><b>38 $</b></li>
+      <li><span>Coupe enfant (12 ans et moins)</span><b>28 $</b></li>
+      <li><span>Taille de barbe</span><b>22 $</b></li></ul></div>
+    <div class="box"><h3>Couleur</h3><ul>
+      <li><span>Retouche des racines</span><b>à partir de 80 $</b></li>
+      <li><span>Couleur complète</span><b>à partir de 105 $</b></li>
+      <li><span>Mèches ou balayage</span><b>à partir de 160 $</b></li></ul></div>
+    <div class="box"><h3>Soins et coiffage</h3><ul>
+      <li><span>Mise en plis</span><b>à partir de 45 $</b></li>
+      <li><span>Soin hydratant</span><b>30 $</b></li>
+      <li><span>Coiffure de soirée</span><b>à partir de 85 $</b></li></ul></div>
+  </div>
+  <p class="note">Taxes en sus. Le prix peut varier selon vos cheveux.</p>
+</section>
+
+<section id="horaire" hidden>
+  <h2>Heures et adresse</h2>
+  <div class="grid">
+    <div class="box"><h3>Heures d’ouverture</h3><ul id="heures"></ul></div>
+    <div class="box"><h3>Nous trouver</h3>
+      <p>1234, rue des Érables-Fictifs<br>Montréal (Québec) H0H 0H0<br>514 555-0142</p>
+      <iframe class="map" id="carte" title="Carte Google Maps de Montréal" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <p class="note" id="secours" hidden>La carte intégrée ne peut pas s’afficher ici.</p>
+      <a href="https://www.google.com/maps/search/?api=1&query=Montr%C3%A9al" target="_blank" rel="noopener">Ouvrir dans Google Maps</a>
+      <p class="note">Adresse fictive : la carte montre Montréal dans son ensemble.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" hidden>
+  <h2>Nous contacter</h2>
+  <div class="grid">
+    <form class="box" id="form">
+      <label>Nom<input name="nom" required autocomplete="name"></label>
+      <label>Courriel<input type="email" name="courriel" required autocomplete="email"></label>
+      <label>Service<select><option>Coupe</option><option>Couleur</option><option>Soins et coiffage</option><option>Autre question</option></select></label>
+      <label>Message<textarea rows="4" required placeholder="Jour et heure souhaités"></textarea></label>
+      <button class="btn">Envoyer la demande</button>
+      <p class="note" id="retour" role="status">Formulaire de démonstration : rien n’est transmis.</p>
+    </form>
+    <div class="box">
+      <h3>Par téléphone</h3><p>514 555-0142</p><br>
+      <h3>Par courriel</h3><p>bonjour@brisemeche.example</p>
+      <p class="note">Pour annuler, appelez-nous au moins 24 heures d’avance.</p>
+    </div>
+  </div>
+</section>
+</main>
+<footer>© 2026 Atelier Brise-Mèche. Entreprise fictive.</footer>
+<script>
+const jours=["Dimanche","Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi"];
+const h=[null,null,[9,18],[9,18],[9,20],[9,20],[9,16]];
+const d=new Date(new Date().toLocaleString("en-US",{timeZone:"America/Toronto"}));
+const j=d.getDay(),t=d.getHours()+d.getMinutes()/60;
+document.getElementById("heures").innerHTML=[1,2,3,4,5,6,0].map(i=>`<li class="${i===j?"today":""}"><span>${jours[i]}${i===j?" (aujourd’hui)":""}</span><b>${h[i]?h[i][0]+" h à "+h[i][1]+" h":"Fermé"}</b></li>`).join("");
+document.getElementById("etat").textContent=h[j]&&t>=h[j][0]&&t<h[j][1]?`Ouvert en ce moment, jusqu’à ${h[j][1]} h.`:"Fermé en ce moment. Consultez nos heures d’ouverture.";
+function route(){
+  const ids=["accueil","services","horaire","contact"];
+  const v=ids.includes(location.hash.slice(1))?location.hash.slice(1):"accueil";
+  ids.forEach(i=>document.getElementById(i).hidden=i!==v);
+  document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+  scrollTo(0,0);
+}
+addEventListener("hashchange",route);route();
+const carte=document.getElementById("carte");
+document.addEventListener("securitypolicyviolation",e=>{
+  if(/frame-src|child-src|default-src/.test(e.effectiveDirective)&&e.blockedURI.includes("google")){carte.hidden=true;document.getElementById("secours").hidden=false;}
+});
+carte.src="https://maps.google.com/maps?q=Montr%C3%A9al&z=10&hl=fr&output=embed";
+document.getElementById("form").addEventListener("submit",e=>{
+  e.preventDefault();e.target.reset();
+  document.getElementById("retour").textContent="Demande reçue (démonstration) : aucun message n’a été envoyé.";
+});
+</script>
+</body>
+</html>
